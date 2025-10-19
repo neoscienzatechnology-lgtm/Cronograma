@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planejamento Mensal - Marketing Digital</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #1e293b;
+            --secondary-color: #475569;
+            --accent-color: #3b82f6;
+            --success-color: #10b981;
+            --warning-color: #f59e0b;
+            --danger-color: #ef4444;
+            --light-bg: #f8fafc;
+            --card-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+        
+        * {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+            color: var(--primary-color);
+        }
+        
+        .card {
+            border: none;
+            box-shadow: var(--card-shadow);
+            border-radius: 12px;
+            transition: all 0.3s ease;
+        }
+        
+        .card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+        
+        .card-header {
+            border-radius: 12px 12px 0 0 !important;
+            border: none;
+            font-weight: 600;
+            padding: 1.25rem 1.5rem;
+        }
+        
+        .card-body {
+            padding: 1.5rem;
+        }
+        
+        .bg-primary-custom {
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%) !important;
+        }
+        
+        .bg-accent-custom {
+            background: linear-gradient(135deg, var(--accent-color) 0%, #2563eb 100%) !important;
+        }
+        
+        .bg-success-custom {
+            background: linear-gradient(135deg, var(--success-color) 0%, #059669 100%) !important;
+        }
+        
+        .bg-warning-custom {
+            background: linear-gradient(135deg, var(--warning-color) 0%, #d97706 100%) !important;
+        }
+        
+        .table {
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        
+        .table thead th {
+            background: var(--primary-color);
+            color: white;
+            font-weight: 600;
+            border: none;
+            padding: 1rem 1.25rem;
+        }
+        
+        .table tbody td {
+            padding: 1rem 1.25rem;
+            border-color: #e2e8f0;
+            vertical-align: middle;
+        }
+        
+        .table-striped tbody tr:nth-of-type(odd) {
+            background-color: #f8fafc;
+        }
+        
+        .icon-wrapper {
+            width: 40px;
+            height: 40px;
+            border-radius: 10px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 12px;
+        }
+        
+        .section-title {
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 2rem;
+        }
+        
+        .action-item h6 {
+            font-weight: 600;
+            color: var(--primary-color);
+            margin-bottom: 0.75rem;
+        }
+        
+        .action-item ul {
+            margin-bottom: 0;
+        }
+        
+        .action-item li {
+            color: var(--secondary-color);
+            margin-bottom: 0.5rem;
+            line-height: 1.5;
+        }
+        
+        .company-header {
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            color: white;
+            border-radius: 12px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+        }
+        
+        .company-name {
+            font-size: 1.75rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+        
+        .company-subtitle {
+            opacity: 0.9;
+            font-size: 1.1rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container py-5">
+        <!-- Cabeçalho -->
+        <div class="company-header text-center">
+            <h1 class="company-name">Lux Touch Cleaning Service</h1>
+            <p class="company-subtitle mb-4">Planejamento Estratégico de Marketing Digital</p>
+            <div class="row justify-content-center">
+                <div class="col-md-8">
+                    <p class="mb-0">Cronograma executivo de atividades e metas para crescimento sustentável em 30 dias</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Objetivo -->
+        <div class="row mb-4">
+            <div class="col-12">
+                <div class="card">
+                    <div class="card-header bg-primary-custom text-white">
+                        <h5 class="mb-0"><i class="fas fa-bullseye me-2"></i>Objetivo Estratégico</h5>
+                    </div>
+                    <div class="card-body">
+                        <p class="mb-0">Estabelecer base sólida de atendimento e presença digital para a Lux Touch Cleaning Service, atrair novos clientes para serviços de limpeza, fidelizar atuais e construir reputação local — sem anúncios pagos.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Cronograma Semanal -->
+        <div class="row mb-4">
+            <div class="col-12">
+                <div class="card">
+                    <div class="card-header bg-success-custom text-white">
+                        <h5 class="mb-0"><i class="fas fa-calendar-week me-2"></i>Cronograma Semanal</h5>
+                    </div>
+                    <div class="card-body p-0">
+                        <div class="table-responsive">
+                            <table class="table table-striped mb-0">
+                                <thead class="table-dark">
+                                    <tr>
+                                        <th>Dia</th>
+                                        <th>Atividade</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><strong>Segunda</strong></td>
+                                        <td>Revisar agenda da semana, confirmar serviços</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Terça</strong></td>
+                                        <td>Postagem em Google/Yelp, responder leads</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Quarta</strong></td>
+                                        <td>Follow-up com clientes atendidos</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Quinta</strong></td>
+                                        <td>Atualizar perfis, buscar parcerias locais</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Sexta</strong></td>
+                                        <td>Relatório parcial, responder avaliações</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Sábado</strong></td>
+                                        <td>Monitorar canais, atendimento leve</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Domingo</strong></td>
+                                        <td>Planejamento estratégico</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Ações Principais -->
+        <div class="row mb-4">
+            <div class="col-12">
+                <div class="card">
+                    <div class="card-header bg-accent-custom text-white">
+                        <h5 class="mb-0"><i class="fas fa-tasks me-2"></i>Ações Estratégicas</h5>
+                    </div>
+                    <div class="card-body">
+                        <div class="row">
+                            <div class="col-md-6 mb-4 action-item">
+                                <div class="d-flex align-items-center mb-3">
+                                    <div class="icon-wrapper bg-success text-white">
+                                        <i class="fas fa-headset"></i>
+                                    </div>
+                                    <h6 class="mb-0">Atendimento ao Cliente</h6>
+                                </div>
+                                <ul class="small">
+                                    <li>Organizar canal único de atendimento (WhatsApp, e-mail ou telefone)</li>
+                                    <li>Criar modelo de resposta rápida para leads</li>
+                                    <li>Realizar follow-up pós-serviço para garantir satisfação</li>
+                                    <li>Solicitar avaliações e depoimentos de clientes satisfeitos</li>
+                                </ul>
+                            </div>
+                            <div class="col-md-6 mb-4 action-item">
+                                <div class="d-flex align-items-center mb-3">
+                                    <div class="icon-wrapper bg-primary text-white">
+                                        <i class="fas fa-globe"></i>
+                                    </div>
+                                    <h6 class="mb-0">Presença Digital Local</h6>
+                                </div>
+                                <ul class="small">
+                                    <li>Criar e otimizar perfis em Google Business Profile</li>
+                                    <li>Configurar perfis em Yelp, Nextdoor, Thumbtack</li>
+                                    <li>Adicionar fotos reais dos serviços de limpeza e equipe</li>
+                                    <li>Publicar postagens semanais sobre serviços de limpeza e depoimentos</li>
+                                </ul>
+                            </div>
+                            <div class="col-md-6 mb-4 action-item">
+                                <div class="d-flex align-items-center mb-3">
+                                    <div class="icon-wrapper bg-info text-white">
+                                        <i class="fas fa-palette"></i>
+                                    </div>
+                                    <h6 class="mb-0">Criação de Artes Digitais</h6>
+                                </div>
+                                <ul class="small">
+                                    <li>Desenvolver todas as artes digitais da empresa</li>
+                                    <li>Criar posts para redes sociais</li>
+                                    <li>Banners e materiais promocionais</li>
+                                    <li>Identidade visual consistente</li>
+                                </ul>
+                            </div>
+                            <div class="col-md-6 mb-4 action-item">
+                                <div class="d-flex align-items-center mb-3">
+                                    <div class="icon-wrapper bg-warning text-white">
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                    <h6 class="mb-0">Gestão de Reputação</h6>
+                                </div>
+                                <ul class="small">
+                                    <li>Monitorar e responder avaliações</li>
+                                    <li>Resolver possíveis conflitos com clientes de forma profissional</li>
+                                    <li>Incentivar avaliações positivas com abordagem pós-serviço</li>
+                                </ul>
+                            </div>
+                            <div class="col-md-6 mb-4 action-item">
+                                <div class="d-flex align-items-center mb-3">
+                                    <div class="icon-wrapper bg-danger text-white">
+                                        <i class="fas fa-handshake"></i>
+                                    </div>
+                                    <h6 class="mb-0">Parcerias Locais</h6>
+                                </div>
+                                <ul class="small">
+                                    <li>Identificar condomínios, imobiliárias e grupos de bairro</li>
+                                    <li>Iniciar contato com pelo menos 1 parceiro estratégico</li>
+                                    <li>Criar proposta de parceria simples (indicação mútua ou desconto)</li>
+                                </ul>
+                            </div>
+                            <div class="col-md-6 mb-4 action-item">
+                                <div class="d-flex align-items-center mb-3">
+                                    <div class="icon-wrapper bg-secondary text-white">
+                                        <i class="fas fa-calendar-alt"></i>
+                                    </div>
+                                    <h6 class="mb-0">Gerenciamento de Schedule</h6>
+                                </div>
+                                <ul class="small">
+                                    <li>Organizar e otimizar agenda de serviços de limpeza</li>
+                                    <li>Coordenar horários com clientes</li>
+                                    <li>Gerenciar disponibilidade da equipe</li>
+                                    <li>Confirmações e lembretes automáticos</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Metas -->
+        <div class="row mb-4">
+            <div class="col-12">
+                <div class="card">
+                    <div class="card-header bg-warning-custom text-white">
+                        <h5 class="mb-0"><i class="fas fa-chart-line me-2"></i>Metas e Projeções</h5>
+                    </div>
+                    <div class="card-body">
+                        <div class="table-responsive">
+                            <table class="table table-bordered">
+                                <thead class="table-light">
+                                    <tr>
+                                        <th>Meta</th>
+                                        <th>Quantidade</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Leads orgânicos gerados</td>
+                                        <td>30</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Clientes convertidos</td>
+                                        <td>mínimo 6, máximo 12</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Receita projetada (6-12 clientes × $160)</td>
+                                        <td>$960 - $1,920</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Avaliações positivas</td>
+                                        <td>10</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Parcerias iniciadas</td>
+                                        <td>1</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Relatório Final -->
+        <div class="row mb-4">
+            <div class="col-12">
+                <div class="card">
+                    <div class="card-header bg-secondary text-white">
+                        <h5 class="mb-0">📊 Relatório Final do Mês</h5>
+                    </div>
+                    <div class="card-body">
+                        <ul class="mb-0">
+                            <li>Leads recebidos e respondidos</li>
+                            <li>Clientes convertidos</li>
+                            <li>Avaliações obtidas</li>
+                            <li>Sugestões de melhoria</li>
+                            <li>Próximas metas para o segundo mês</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Benefícios -->
+        <div class="row">
+            <div class="col-12">
+                <div class="card">
+                    <div class="card-header bg-dark text-white">
+                        <h5 class="mb-0">✅ Benefícios Esperados</h5>
+                    </div>
+                    <div class="card-body">
+                        <ul class="mb-0">
+                            <li>Atendimento profissional e ágil</li>
+                            <li>Crescimento orgânico da base de clientes</li>
+                            <li>Reputação sólida nos canais locais</li>
+                            <li>Economia de tempo com gestão centralizada</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
